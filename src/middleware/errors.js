@@ -1,5 +1,9 @@
 import { AppError } from '../errors.js';
 
+// Lets async route handlers pass errors to the error middleware
+export const asyncHandler = (fn) => (req, res, next) =>
+  Promise.resolve(fn(req, res, next)).catch(next);
+
 export function notFound(req, res, next) {
   next(new AppError('Not found', 404));
 }

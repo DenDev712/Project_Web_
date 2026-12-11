@@ -1,7 +1,7 @@
 {
   "name": "week06",
   "version": "1.0.0",
-  "description": "Advanced Web Programming - week06 project",
+  "description": "Advanced Web Programming - simple social media app",
   "type": "module",
   "main": "src/server.js",
   "scripts": {
